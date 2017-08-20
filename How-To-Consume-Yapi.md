@@ -92,6 +92,10 @@ This process gets the the sermon detail
 |----------|:-------------:|
 | GET |  [HOST]/api/sermon/[SERMON_ID] |
 
+- You need to provide the ```sermon_id``` on the url
+- ```sermon_id``` is provided upon retrieving the list of sermons
+     - can be identified as ```Id```
+
 ### Sample response
 
 ```json
