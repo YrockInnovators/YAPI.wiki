@@ -45,6 +45,7 @@ This process gets the sermons in the the series
 
 - You need to provide the ```series_id``` on the url
 - ```series_id``` is provided upon retrieving the list of series
+     - can be identified as ```Id```
 
 ### Sample response
 
