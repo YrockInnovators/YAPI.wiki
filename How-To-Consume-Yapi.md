@@ -18,7 +18,7 @@ Yapi.Web 0.0.0.1
 
 ## Series
 
-This is the process where the device gets the available serieses.
+This is the process where the device gets the available series.
 
 | Method |      URL |
 |----------|:-------------:|
