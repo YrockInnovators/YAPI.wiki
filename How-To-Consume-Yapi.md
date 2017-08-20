@@ -4,7 +4,7 @@ A simple web-api that serves as the data-feeder to yrock mobile from the yrock w
 
 ## Host check
 
-This process checks availability of the host. (If it is alive)
+This process checks availability of the host(if it is alive).
 
 | Method |      URL |
 |----------|:-------------:|
