@@ -1,6 +1,6 @@
 # Yapi
 
-A simple web-api that serves as the middleware for yrock website and yrock mobile. This page discusses the processes of consuming the web-api.
+A simple web-api that serves as the data-feeder to yrock mobile from the yrock website. This page discusses the processes of consuming the web-api.
 
 ## Series
 
