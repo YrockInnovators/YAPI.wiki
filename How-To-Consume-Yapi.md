@@ -83,3 +83,21 @@ This process gets the sermons in the the series
     }
 ]
 ```
+
+## Sermon
+
+This process gets the the sermon detail
+
+| Method |      URL |
+|----------|:-------------:|
+| GET |  [HOST]/api/sermon/[SERMON_ID] |
+
+### Sample response
+
+```json
+{
+    "Title": "Discipleship Journey",
+    "Date": "2017-07-02T00:00:00",
+    "Body": "<p>What is a DNA</p>\n\n<p>..."
+}
+```
