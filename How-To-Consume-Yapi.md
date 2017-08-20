@@ -8,9 +8,32 @@ This is the process where the device gets the available series.
 
 | Method |      URL |
 |----------|:-------------:|
-| col 1 is |  left-aligned |
-| col 2 is |    centered   |
-| col 3 is | right-aligned |
+| GET |  [HOST]/api/series |
+
+### Sample output
+
+```json
+[
+    {
+        "Id": 1386,
+        "Title": "Living Leaving",
+        "Date": "2017-08-20T10:42:45.0442511+08:00",
+        "Sermons": 1
+    },
+    {
+        "Id": 1381,
+        "Title": "Church 101",
+        "Date": "2017-08-20T10:42:43.3377374+08:00",
+        "Sermons": 0
+    },
+    {
+        "Id": 1055,
+        "Title": "DNA",
+        "Date": "2017-08-20T10:42:41.6490532+08:00",
+        "Sermons": 5
+    }
+]
+```
     
 
 The [old GHL.Cabin](http://esg-pc:3000/ghl/cabin) will still be available as a reference for learning ASP.Net Core.
