@@ -4,7 +4,7 @@ A simple web-api that serves as the data-feeder to yrock mobile from the yrock w
 
 ## Series
 
-This is the process where the device gets the available series.
+This is the process where the device gets the available serieses.
 
 | Method |      URL |
 |----------|:-------------:|
