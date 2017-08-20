@@ -2,6 +2,20 @@
 
 A simple web-api that serves as the data-feeder to yrock mobile from the yrock website. This page discusses the processes of consuming the web-api.
 
+## Host check
+
+This process checks availability of the host. (If it is alive)
+
+| Method |      URL |
+|----------|:-------------:|
+| GET |  [HOST]/api/host_check |
+
+### Sample output
+
+```html
+Yapi.Web 0.0.0.1
+```
+
 ## Series
 
 This is the process where the device gets the available serieses.
